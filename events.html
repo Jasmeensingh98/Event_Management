@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6f5f0">
+  <title>Explore Events | Momentum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body><div id="site-header"></div><main class="page-main page-width">
+  <section class="page-title"><p class="eyebrow">THE GOOD THINGS, ALL IN ONE PLACE</p><h1>Find your next<br><em>favorite memory.</em></h1><p>Gatherings with good people, thoughtful details, and a reason to get out the door.</p></section>
+  <section class="event-browser" aria-label="Browse events"><form class="filter-bar" id="event-filters">
+    <label class="filter-search"><span>Search events</span><input id="event-search" type="search" placeholder="Name, place, or keyword" autocomplete="off"></label>
+    <label><span>Category</span><select id="event-category"><option value="">All categories</option><option>Music</option><option>Business</option><option>Food &amp; Drink</option><option>Wellness</option><option>Arts &amp; Culture</option></select></label>
+    <label><span>Date from</span><input id="event-date" type="date"></label>
+    <label><span>When</span><select id="event-status"><option value="upcoming">Upcoming</option><option value="past">Past</option><option value="all">Any date</option></select></label>
+    <label><span>Sort by</span><select id="event-sort"><option value="date">Soonest</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option></select></label>
+  </form>
+  <div class="results-line"><p id="event-count" aria-live="polite"></p><button class="text-button" id="clear-filters" type="button">Clear filters</button></div>
+  <div class="event-grid" id="all-events" aria-live="polite"></div>
+  <div class="empty-state" id="events-empty" hidden><span class="empty-state__mark">✳</span><h2>No gatherings found</h2><p>Try a different search or clear your filters.</p><button class="button button--dark" id="empty-clear-filters" type="button">Clear filters</button></div>
+  </section>
+</main><div id="site-footer"></div><div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+<script type="module" src="js/main.js"></script><script type="module" src="js/events.js"></script></body></html>
